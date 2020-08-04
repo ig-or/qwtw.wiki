@@ -1,9 +1,11 @@
 Line styles info:
+Below is just a C++/QT code which can help you for create a line style
+ * "-b" simple blue line
+  * "t-r" triangles connected by line
+  * "e g"  green circles (not connected)
 
 
 
-		int sn = line->style.size();
-		
 		if (sn > 0) { //    last is always color:
 			//  set color:
 			switch (line->style[sn - 1]) {
@@ -52,6 +54,5 @@ Line styles info:
 			};
 
 		}
-
 
 

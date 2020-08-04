@@ -29,14 +29,13 @@ After this, press "clip" button:
  ![](img/clip-2.png "clipping examples")
 
 
-
 * you can create a "Power Spectral Dencity" plot for some  (selected) area of your plot, by pressing "f" button
 
 First, select a desired time range with ZOOM tool and then press "f" button:
 
 ![](img/psd-1.png "marker examples")
 
-After this (in new small window) select lines for which you'd like to create a PSD plots, select "window size" (not very big) and close this small window (Alt+F4?).  Enjoy new PSD plot! You can easily estimate the frequency of the original signal.
+After this (in new small window) select lines for which you'd like to create a PSD plots, select "window size" (not very big) and close this small window (Alt+F4?).  Enjoy new PSD plot! You can easily estimate the frequency of the original signal. Again, PSD was created only from the data which were visible on the 'original' plot.
 
 ![](img/psd-2.png "marker examples")
 
@@ -46,3 +45,4 @@ After this (in new small window) select lines for which you'd like to create a P
 
 
 At the very beginning I tried to make some tool with very simple and mathlab-like interface. But after some time, new features were added.
+ 
