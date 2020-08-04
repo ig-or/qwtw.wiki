@@ -40,6 +40,9 @@ After this (in new small window) select lines for which you'd like to create a P
 
 ![](img/psd-2.png "marker examples")
 
+* you can draw a 'meta-window' with list of all plots; This is very convenient in case you have 10 - 15 plots or even more
 
-At the very beginning I tried to make some tool with very simple and mathlab-like interface. But after some time, new features were added. 
+![](img/meta-window.png "meta-window example")
 
+
+At the very beginning I tried to make some tool with very simple and mathlab-like interface. But after some time, new features were added.
